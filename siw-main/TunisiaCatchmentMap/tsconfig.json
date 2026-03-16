@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es5",
+    "outDir": "dist/",
+    "sourceMap": true,
+    "rootDir": ".",
+    "typeRoots": [
+      "node_modules/@types"
+    ],
+    "lib": ["es5", "es2015", "dom"],
+    "noImplicitAny": true,
+    "strictNullChecks": false
+  },
+  "files": ["src/visual.ts"]
+}

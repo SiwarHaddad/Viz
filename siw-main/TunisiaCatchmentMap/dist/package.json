@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"Siwar Haddad","email":"siwar.haddad@ensi-uma.tn"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/TunisiaCatchmentMapD3Catcher.pbiviz.json"
+			}
+		],
+		"visual": {"name":"TunisiaCatchmentMap","displayName":"Tunisia Catchment Map","guid":"TunisiaCatchmentMapD3Catcher","visualClassName":"Visual","version":"1.0.0.0","description":"Custom Power BI visual showing catchment areas for Tunisian bank agencies using D3.js","supportUrl":"https://value.com/support?name=Siwar%20Haddad&email=siwar.haddad%40ensi-uma.tn ","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

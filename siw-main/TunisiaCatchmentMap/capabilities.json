@@ -1,0 +1,87 @@
+{
+  "privileges": [],
+  "supportsHighlight": true,
+  "supportsKeyboardFocus": true,
+  "supportsLandingPage": true,
+  "supportsEmptyDataView": true,
+  "supportsMultiVisualSelection": true,
+  "tooltips": {
+    "supportedTypes": {
+      "default": true,
+      "canvas": true
+    },
+    "supportEnhancedTooltips": true
+  },
+  "dataRoles": [
+    { "name": "agencyId", "kind": "Grouping", "displayName": "Agency ID" },
+    { "name": "agencyName", "kind": "Grouping", "displayName": "Agency Name" },
+    { "name": "agencyLat", "kind": "GroupingOrMeasure", "displayName": "Agency Latitude" },
+    { "name": "agencyLng", "kind": "GroupingOrMeasure", "displayName": "Agency Longitude" },
+    { "name": "radiusKm", "kind": "Measure", "displayName": "Radius Km" },
+    { "name": "poiId", "kind": "Grouping", "displayName": "POI ID" },
+    { "name": "poiName", "kind": "Grouping", "displayName": "POI Name" },
+    { "name": "poiCategory", "kind": "Grouping", "displayName": "POI Category" },
+    { "name": "poiLat", "kind": "GroupingOrMeasure", "displayName": "POI Latitude" },
+    { "name": "poiLng", "kind": "GroupingOrMeasure", "displayName": "POI Longitude" }
+  ],
+  "dataViewMappings": [
+    {
+      "conditions": [
+        {
+          "agencyId": { "max": 1 },
+          "agencyName": { "max": 1 },
+          "agencyLat": { "max": 1 },
+          "agencyLng": { "max": 1 },
+          "radiusKm": { "max": 1 },
+          "poiId": { "max": 1 },
+          "poiName": { "max": 1 },
+          "poiCategory": { "max": 1 },
+          "poiLat": { "max": 1 },
+          "poiLng": { "max": 1 }
+        }
+      ],
+      "table": {
+        "rows": {
+          "select": [
+            { "for": { "in": "agencyId" } },
+            { "for": { "in": "agencyName" } },
+            { "for": { "in": "agencyLat" } },
+            { "for": { "in": "agencyLng" } },
+            { "for": { "in": "radiusKm" } },
+            { "for": { "in": "poiId" } },
+            { "for": { "in": "poiName" } },
+            { "for": { "in": "poiCategory" } },
+            { "for": { "in": "poiLat" } },
+            { "for": { "in": "poiLng" } }
+          ],
+          "dataReductionAlgorithm": {
+            "top": { "count": 30000 }
+          }
+        }
+      }
+    }
+  ],
+  "objects": {
+    "mapSettings": {
+      "displayNameKey": "Card_MapSettings",
+      "properties": {
+        "defaultZoom": {
+          "displayNameKey": "Prop_DefaultZoom",
+          "type": { "numeric": true }
+        },
+        "circleOpacity": {
+          "displayNameKey": "Prop_CircleOpacity",
+          "type": { "numeric": true }
+        },
+        "poiMarkerSize": {
+          "displayNameKey": "Prop_PoiMarkerSize",
+          "type": { "numeric": true }
+        },
+        "showLegend": {
+          "displayNameKey": "Prop_ShowLegend",
+          "type": { "bool": true }
+        }
+      }
+    }
+  }
+}

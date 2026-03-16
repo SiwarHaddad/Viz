@@ -1,0 +1,21 @@
+{
+  "Role_AgencyId": "Agency ID",
+  "Role_AgencyName": "Agency Name",
+  "Role_AgencyLat": "Agency Latitude",
+  "Role_AgencyLng": "Agency Longitude",
+  "Role_PoiId": "POI ID",
+  "Role_PoiName": "POI Name",
+  "Role_PoiCategory": "POI Category",
+  "Role_PoiLat": "POI Latitude",
+  "Role_PoiLng": "POI Longitude",
+  "Role_DistanceKm": "Distance Km",
+  "Role_RadiusKm": "Radius Km",
+  "Role_Tooltips": "Tooltips",
+  "Card_MapSettings": "Map settings",
+  "Prop_DefaultZoom": "Default zoom",
+  "Prop_CircleOpacity": "Circle opacity",
+  "Prop_PoiMarkerSize": "POI marker size",
+  "Landing_Title": "Tunisia catchment map",
+  "Landing_Body": "Bind the agency, POI, distance, and radius fields, then select one or more agencies to display catchment areas."
+
+}
